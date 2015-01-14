@@ -12,3 +12,13 @@ instalar apache
 sudo apt-get install apache 2
 comprobar nuestra ip
 igconfig  
+
+cd ..
+var
+cd ..
+www
+cd ..
+html
+sale indext.html
+sudo nano hola.html
+<h1>hola<\h1>
