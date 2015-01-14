@@ -21,4 +21,4 @@ cd ..
 html
 sale indext.html
 sudo nano hola.html
-<h1>hola<\h1>
+<h1>hola<\h1> lo guardas y entonces sale lo que escribes en el nano en la pag
