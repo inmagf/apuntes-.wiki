@@ -7,18 +7,31 @@ Seguiremos los siguientes pasos:
 COMANDOS DE LINUX
 
 refrescar listado de paquetes
-    sudo apt-get update
-actualizar paquetes
-    sudo apt-get upgrade
-instalar apache
-    sudo apt-get install apache 2
-comprobar nuestra ip
-igconfig  
- nano editor de texto
-ls lista de ficheros 
-rmdir borrar un directorio
-mkdir crear un directorio
+    
+--sudo apt-get update
 
+
+actualizar paquetes
+   
+ --sudo apt-get upgrade
+
+
+instalar apache
+   
+
+ --sudo apt-get install apache 2
+
+comprobar nuestra ip
+
+ifconfig  
+
+ nano editor de texto
+
+ls lista de ficheros 
+
+rmdir borrar un directorio
+
+mkdir crear un directorio
 
 cd ..
 var
